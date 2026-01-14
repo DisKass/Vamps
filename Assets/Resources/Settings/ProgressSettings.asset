@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 289cde5833cb8924cbbbdf80748358fb, type: 3}
+  m_Name: ProgressSettings
+  m_EditorClassIdentifier: 
+  UseXP: 1
+  OpenLevelsWithXP: 0
+  ClearXPAfterEachLevel: 0
+  levelSettings:
+  - XpRequired: 5
+  - XpRequired: 15
+  - XpRequired: 25
+  - XpRequired: 35
+  - XpRequired: 45
+  - XpRequired: 55
+  - XpRequired: 65
+  - XpRequired: 75
+  - XpRequired: 85
+  - XpRequired: 95
+  - XpRequired: 105
+  - XpRequired: 115
+  - XpRequired: 125
+  - XpRequired: 135
+  - XpRequired: 145
+  - XpRequired: 155
+  - XpRequired: 165
+  - XpRequired: 175
+  - XpRequired: 185
+  - XpRequired: 200
+  - XpRequired: 215
+  - XpRequired: 230
+  - XpRequired: 245
+  - XpRequired: 260
+  - XpRequired: 275
+  - XpRequired: 290
+  - XpRequired: 305
+  - XpRequired: 320
+  - XpRequired: 340
+  - XpRequired: 360
+  - XpRequired: 380
+  - XpRequired: 400
+  featureSettings: []

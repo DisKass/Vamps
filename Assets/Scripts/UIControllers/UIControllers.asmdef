@@ -1,0 +1,27 @@
+{
+    "name": "UIControllers",
+    "rootNamespace": "",
+    "references": [
+        "GUID:de6713d55efb74410b115525456e47b4",
+        "GUID:43488f4e89b2b42febfc19cf051533ff",
+        "GUID:0d8beb7f090555447a6cf5ce9e54dbb4",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:90f025be88012d14d8d1cd24ee60334b",
+        "GUID:066c29f374f3cd84bb39c9f1ebbece8b",
+        "GUID:39e55e28a883bb94199132c7fa68b2c5",
+        "GUID:fdea9ec03baf27c4fa7d8c57488f123f",
+        "GUID:b2d976d93e2d76544b228c8cce967767",
+        "GUID:e59bf9fc7d5a44b18a819a92edd46163",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:f5f01a091e0d746659b4380253d52f4e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
